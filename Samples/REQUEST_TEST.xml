@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<message>
+  <header>
+    <messageName>REQUEST_TEST</messageName>
+    <transactionId />
+    <timeStamp />
+  </header>
+  <body />
+  <return>
+    <returnCode>0</returnCode>
+    <returnMessage />
+  </return>
+</message>
